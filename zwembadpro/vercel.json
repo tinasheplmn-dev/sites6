@@ -1,0 +1,81 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/zwembad-renovatie",
+      "destination": "/project-zwembad-renovatie",
+      "permanent": true
+    },
+    {
+      "source": "/zwembadrand-vervangen",
+      "destination": "/project-zwembadrand-vervangen",
+      "permanent": true
+    },
+    {
+      "source": "/whirlpool-renovatie",
+      "destination": "/project-whirlpool-renovatie",
+      "permanent": true
+    },
+    {
+      "source": "/tegelreparatie-wand",
+      "destination": "/project-tegelreparatie-wand",
+      "permanent": true
+    },
+    {
+      "source": "/tegelreparatie-starand",
+      "destination": "/project-tegelreparatie-starand",
+      "permanent": true
+    },
+    {
+      "source": "/tegelreparatie-vloer-wedstrijdbad",
+      "destination": "/project-tegelreparatie-vloer-wedstrijdbad",
+      "permanent": true
+    },
+    {
+      "source": "/tegelreparatie-beweegbare-bodem",
+      "destination": "/project-tegelreparatie-beweegbare-bodem",
+      "permanent": true
+    },
+    {
+      "source": "/startblokken-renovatie",
+      "destination": "/project-startblokken-renovatie",
+      "permanent": true
+    },
+    {
+      "source": "/reiniging-bufferkelder",
+      "destination": "/project-reiniging-bufferkelder",
+      "permanent": true
+    },
+    {
+      "source": "/overloopgoot-renovatie-zwembad",
+      "destination": "/project-overloopgoot-renovatie-zwembad",
+      "permanent": true
+    },
+    {
+      "source": "/overloopgoot-renovatie",
+      "destination": "/project-overloopgoot-renovatie",
+      "permanent": true
+    },
+    {
+      "source": "/whirlpool-mozaiek",
+      "destination": "/project-whirlpool-mozaiek",
+      "permanent": true
+    },
+    {
+      "source": "/overloopgoot-coaten",
+      "destination": "/project-overloopgoot-coaten",
+      "permanent": true
+    },
+    {
+      "source": "/bufferkelder-inspectie",
+      "destination": "/project-bufferkelder-inspectie",
+      "permanent": true
+    },
+    {
+      "source": "/bufferkelder-coaten",
+      "destination": "/project-bufferkelder-coaten",
+      "permanent": true
+    }
+  ]
+}
