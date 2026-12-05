@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /_bouw/
+Disallow: /winkelwagen.html
+Disallow: /afrekenen.html
+Sitemap: https://eduvate.nl/sitemap.xml
