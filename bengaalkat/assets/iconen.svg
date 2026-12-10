@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+<defs>
+<symbol id="i-rozet" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12.4 3.1c2.3.1 3.4 1.1 2.9 2.1-.4.8-1.8.9-3.3.8-1.8-.1-3.2.4-4 1.6-.6.9-1.7 1.2-2.4.5-.9-1 .1-2.9 2-4 1.4-.8 3.1-1.1 4.8-1zm6.3 4.4c1.4 1.4 2 3.4 1.8 5.4-.1 1.2-1.1 1.7-1.9 1.1-.7-.5-.6-1.5-.7-2.6-.1-1.3-.6-2.3-1.3-3-.7-.8-.6-1.8.3-2.1.6-.2 1.2.4 1.8 1.2zM5.1 11.5c.9 0 1.3 1 1.4 2.2.2 1.8 1.2 3.3 2.8 3.9 1 .4 1.4 1.3.8 2-.7.8-2.5.4-3.9-.7-1.6-1.3-2.4-3.2-2.3-5.1.1-1.4.5-2.3 1.2-2.3zm12.5 5.4c.8.5.6 1.6-.4 2.4-1.3 1.1-3 1.6-4.6 1.4-1.1-.1-1.6-.9-1.2-1.6.4-.7 1.4-.7 2.5-.9 1.1-.2 1.9-.7 2.5-1.2.4-.3.8-.4 1.2-.1z"/><ellipse cx="12" cy="12.2" rx="4.1" ry="3.6" fill="currentColor" stroke="none" opacity=".45"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></symbol>
+<symbol id="i-kaart" viewBox="0 0 24 24"><path d="M9 4 3.5 6v14L9 18l6 2 5.5-2V4L15 6 9 4z"/><path d="M9 4v14M15 6v14"/></symbol>
+<symbol id="i-loep" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/><path d="m8 10.6 1.8 1.8 3.2-3.4"/></symbol>
+<symbol id="i-schild" viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.6 3.1 8.2 7.5 9.5 4.4-1.3 7.5-4.9 7.5-9.5V6L12 3z"/><path d="m8.8 12 2.3 2.3 4.2-4.6"/></symbol>
+<symbol id="i-euro" viewBox="0 0 24 24"><path d="M17.5 6.4A7 7 0 0 0 7 12a7 7 0 0 0 10.5 5.6"/><path d="M4.5 10h8M4.5 14h8"/></symbol>
+<symbol id="i-kitten" viewBox="0 0 24 24"><path d="M5 4.5 8.6 8a8.6 8.6 0 0 1 6.8 0L19 4.5v8.3c0 3.9-3.1 6.7-7 6.7s-7-2.8-7-6.7V4.5z"/><circle cx="9.3" cy="12.2" r=".9" fill="currentColor"/><circle cx="14.7" cy="12.2" r=".9" fill="currentColor"/><path d="m11 15 1 .8 1-.8"/></symbol>
+<symbol id="i-poot" viewBox="0 0 24 24"><ellipse cx="12" cy="16" rx="4.2" ry="3.4"/><circle cx="6.3" cy="10.6" r="1.7"/><circle cx="9.6" cy="6.9" r="1.7"/><circle cx="14.4" cy="6.9" r="1.7"/><circle cx="17.7" cy="10.6" r="1.7"/></symbol>
+<symbol id="i-huis-poot" viewBox="0 0 24 24"><path d="M3.5 11 12 4l8.5 7"/><path d="M5.5 9.5V20h13V9.5"/><ellipse cx="12" cy="16" rx="2" ry="1.6"/><circle cx="9.6" cy="13.2" r=".9"/><circle cx="12" cy="12" r=".9"/><circle cx="14.4" cy="13.2" r=".9"/></symbol>
+<symbol id="i-kroon" viewBox="0 0 24 24"><path d="M4 8l4 4 4-6 4 6 4-4-1.5 10h-13L4 8z"/><path d="M5.5 20h13"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5.5h16v10H10l-4.5 3.5v-3.5H4v-10z"/><path d="M8 9.5h8M8 12.5h5"/></symbol>
+<symbol id="i-druppel" viewBox="0 0 24 24"><path d="M12 3.5s-6 6.6-6 10.6a6 6 0 0 0 12 0c0-4-6-10.6-6-10.6z"/><path d="M9.3 14.6a2.8 2.8 0 0 0 2.7 2.6"/></symbol>
+<symbol id="i-bol" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7.5"/><path d="M6 8c4 0 8 2.5 10.5 8.5M5 12.5c3.4.2 6 2.2 7.2 6.8M9 4.9c3.4 1.1 6.6 4.7 7.6 10"/><path d="M18 18.5c1.2 1.4 2.4 1.6 3 1"/></symbol>
+<symbol id="i-oog" viewBox="0 0 24 24"><path d="M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6z"/><path d="M12 8.8c-.9 1-1.3 2-1.3 3.2s.4 2.2 1.3 3.2c.9-1 1.3-2 1.3-3.2s-.4-2.2-1.3-3.2z"/></symbol>
+<symbol id="i-gezin" viewBox="0 0 24 24"><circle cx="8" cy="7.5" r="2.6"/><path d="M3.5 19v-1.5a4.5 4.5 0 0 1 9 0V19"/><path d="M14 10.2 15.6 12a3.6 3.6 0 0 1 2.8 0l1.6-1.8v4.2c0 2-1.5 3.4-3 3.4s-3-1.4-3-3.4v-4.2z"/></symbol>
+<symbol id="i-borstel" viewBox="0 0 24 24"><rect x="4" y="4" width="10" height="7" rx="2"/><path d="M6 11v3M8.5 11v3M11 11v3"/><path d="M14 7.5h2.5a2 2 0 0 1 2 2V20"/></symbol>
+<symbol id="i-hart" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.1A4.2 4.2 0 0 1 12 7.3a4.2 4.2 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/></symbol>
+<symbol id="i-spuit" viewBox="0 0 24 24"><path d="m15 4 5 5M17.5 6.5l-9.8 9.8-3 .7.7-3L15.2 4.2"/><path d="m9 9.8 2 2M11.5 7.3l2 2M4.7 19.3l2-2"/></symbol>
+<symbol id="i-stamboom" viewBox="0 0 24 24"><rect x="9" y="3.5" width="6" height="4.5" rx="1"/><rect x="3.5" y="16" width="6" height="4.5" rx="1"/><rect x="14.5" y="16" width="6" height="4.5" rx="1"/><path d="M12 8v4M6.5 16v-4h11v4"/></symbol>
+<symbol id="i-vlekken" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M7.2 4.6c1.5-.4 2.8.6 2.6 1.9-.2 1.4-2 2.1-3.2 1.5-1.4-.7-1-3 .6-3.4zM16.4 6c1.6.1 2.4 1.6 1.7 2.8-.7 1.1-2.6 1-3.1-.2-.5-1.2.2-2.7 1.4-2.6zM11.2 10.4c1.9-.3 3.4 1.1 3 2.8-.4 1.6-2.6 2.2-3.9 1.2-1.4-1-1-3.7.9-4zM5.4 14.2c1.3 0 2 1.4 1.4 2.4s-2.2 1.1-2.8 0c-.5-1 .2-2.4 1.4-2.4zM17.5 15c1.6.2 2.4 1.8 1.6 3s-2.8 1-3.2-.3c-.4-1.3.3-2.9 1.6-2.7zM10.6 18.2c1 0 1.6 1 1.1 1.8-.5.7-1.8.7-2.1-.1-.3-.8.2-1.7 1-1.7z"/></symbol>
+<symbol id="i-marmer" viewBox="0 0 24 24"><path d="M3 8c3-2.5 5.5-2.5 8 0s5 2.5 10 0"/><path d="M3 13c2.5-1.8 4.6-1.6 6.6.4 1.6 1.6 3.4 1.8 5.4.4"/><path d="M8 18c2-1.4 4-1.4 6 0s4.2 1.3 7-.6"/><path d="M17.5 12.2c1.3-.9 2.4-1 3.5-.2"/></symbol>
+<symbol id="i-mand" viewBox="0 0 24 24"><path d="M3.5 12.5h17l-1.6 6.2a1.8 1.8 0 0 1-1.7 1.3H6.8a1.8 1.8 0 0 1-1.7-1.3l-1.6-6.2z"/><path d="M7 12.5a5 5 0 0 1 10 0"/><path d="M8.5 15.5h7"/></symbol>
+<symbol id="i-waarschuwing" viewBox="0 0 24 24"><path d="M12 4 2.8 19.5h18.4L12 4z"/><path d="M12 10v4.3"/><circle cx="12" cy="17" r=".6" fill="currentColor"/></symbol>
+<symbol id="i-vliegtuig-x" viewBox="0 0 24 24"><path d="M10.5 13.5 3 11l1.5-1.5 8 .8 4-4.1a1.8 1.8 0 0 1 2.6 2.6l-4.1 4 .8 8L14.3 22l-2.5-7.5"/><path d="m3 3 18 18"/></symbol>
+<symbol id="i-cattery" viewBox="0 0 24 24"><path d="M3 20V10l9-6 9 6v10"/><path d="M9 20v-4.6l1.6 1.4a2.4 2.4 0 0 1 2.8 0L15 15.4V20"/></symbol>
+<symbol id="i-plus-poot" viewBox="0 0 24 24"><ellipse cx="10" cy="16.5" rx="3.4" ry="2.8"/><circle cx="5.4" cy="12.2" r="1.4"/><circle cx="8.2" cy="9.2" r="1.4"/><circle cx="12" cy="9.2" r="1.4"/><circle cx="14.6" cy="12.2" r="1.4"/><path d="M18.5 3.5v5M16 6h5"/></symbol>
+<symbol id="i-kalender" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+<symbol id="i-pijl" viewBox="0 0 24 24"><path d="M4.5 12h15M13.5 6l6 6-6 6"/></symbol>
+<symbol id="i-omlaag" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></symbol>
+<symbol id="i-sluit" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="m4 7 8 6 8-6"/></symbol>
+<symbol id="i-facebook" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M13.4 21v-7.6h2.6l.4-3h-3V8.5c0-.9.3-1.5 1.5-1.5h1.6V4.3c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.6v3h2.7V21h3.1z"/></symbol>
+<symbol id="i-forum" viewBox="0 0 24 24"><path d="M3.5 5h11v7.5H8L4.8 15v-2.5H3.5V5z"/><path d="M17 9h3.5v7.5h-1.3V19L16 16.5h-5.5v-2"/></symbol>
+</defs>
+</svg>
