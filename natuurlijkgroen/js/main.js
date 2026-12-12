@@ -15,11 +15,15 @@
   var min = nu.getHours() * 60 + nu.getMinutes();
   var werkdag = dag >= 1 && dag <= 5;
   var open = werkdag && min >= 480 && min < 1080;
+  var engels = document.documentElement.lang === 'en';
+  var teksten = engels
+    ? ['Available now, until 18:00', 'Available today from 8:00', 'Available tomorrow from 8:00', 'Back on Monday, email any time']
+    : ['Nu bereikbaar, tot 18.00 uur', 'Vandaag bereikbaar vanaf 8.00 uur', 'Morgen bereikbaar vanaf 8.00 uur', 'Maandag weer bereikbaar, mail kan altijd'];
   var tekst;
-  if (open) tekst = 'Nu bereikbaar, tot 18.00 uur';
-  else if (werkdag && min < 480) tekst = 'Vandaag bereikbaar vanaf 8.00 uur';
-  else if (dag >= 1 && dag <= 4) tekst = 'Morgen bereikbaar vanaf 8.00 uur';
-  else tekst = 'Maandag weer bereikbaar, mail kan altijd';
+  if (open) tekst = teksten[0];
+  else if (werkdag && min < 480) tekst = teksten[1];
+  else if (dag >= 1 && dag <= 4) tekst = teksten[2];
+  else tekst = teksten[3];
   document.querySelectorAll('[data-openstatus]').forEach(function (el) {
     var s = el.querySelector('span'); if (s) s.textContent = tekst;
     var stip = el.querySelector('.stip'); if (stip && !open) stip.classList.add('uit');
@@ -111,6 +115,13 @@
       var kaart = rij.firstElementChild;
       var breedte = kaart ? kaart.getBoundingClientRect().width + 16 : 300;
       rij.scrollBy({ left: breedte * Number(k.getAttribute('data-schuif')), behavior: kalm ? 'auto' : 'smooth' });
+    });
+  });
+
+  /* ---------- taalkeuze: blijf op dezelfde plek op de pagina ---------- */
+  document.querySelectorAll('[data-taal] a:not([aria-current])').forEach(function (a) {
+    a.addEventListener('click', function () {
+      if (location.hash) a.setAttribute('href', a.getAttribute('href').split('#')[0] + location.hash);
     });
   });
 

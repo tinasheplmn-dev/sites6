@@ -425,4 +425,33 @@ footer .socials .icoon { width: 20px; height: 20px; }
   body:has(.actiebalk.zichtbaar) .wa:not(:has(.wa-kaart:not([hidden]))) { opacity: 0; translate: 0 12px; pointer-events: none; }
 }
 @media (max-width: 860px) { .p6 { grid-column: span 2; } }
-.voet-raster li a, .topbalk a { display: inline-flex; align-items: center; min-height: 28px; }
+@media (min-width: 861px) { .voet-raster li a, .topbalk a { display: inline-flex; align-items: center; min-height: 28px; } }
+
+/* ---------- taalkeuze NL / EN ---------- */
+.menu { margin-left: auto; }
+.taal { display: flex; align-items: center; gap: 2px; padding: 3px; flex: none; border: 1.5px solid rgba(255, 255, 255, .35); border-radius: 4px; }
+.taal a { min-width: 44px; min-height: 42px; display: grid; place-items: center; border-radius: 3px; font-size: .85rem; font-weight: 700; letter-spacing: .1em; color: #f3f5f0; transition: background .2s ease, color .2s ease; }
+.taal a[aria-current] { background: var(--merk-licht); color: var(--inkt); }
+.taal a:not([aria-current]):hover { color: var(--merk-licht); }
+@media (max-width: 1180px) and (min-width: 1021px) {
+  .navbalk .wrap { gap: 1.2rem; }
+  .logo img { width: clamp(190px, 17vw, 230px); }
+  .menu { gap: 1rem; }
+  .menu .knop { padding-inline: 1rem; }
+}
+/* met de taalknop erbij past het volle menu niet meer onder 1020: dan klapt het in */
+@media (max-width: 1020px) {
+  .menuknop { display: grid; }
+  .menu { position: fixed; inset: 0; background: var(--inkt); flex-direction: column; align-items: flex-start; justify-content: center; gap: 1.2rem; padding: 6rem 2rem 2rem; font-size: 1.6rem; font-family: var(--display); font-weight: 700; transform: translateX(100%); visibility: hidden; transition: transform .35s var(--vlot), visibility .35s; z-index: -1; }
+  .menu.open { transform: none; visibility: visible; }
+  .menu .knop { font-family: var(--body); font-size: 1.05rem; margin-top: 1rem; }
+}
+/* zodra het menu inklapt: alleen de andere taal, als ronde knop naast de menuknop */
+@media (max-width: 1020px) {
+  .navbalk .wrap { gap: .6rem; }
+  .taal { margin-left: auto; border: 0; padding: 0; }
+  .taal a[aria-current] { display: none; }
+  .taal a { width: 48px; height: 48px; min-height: 0; border-radius: 50%; border: 1.5px solid rgba(255, 255, 255, .5); }
+}
+.topbalk a, .topbalk .status, .topbalk .verberg-m { white-space: nowrap; }
+.topbalk .verberg-m { overflow: hidden; text-overflow: ellipsis; min-width: 0; }
