@@ -54,33 +54,45 @@
   }
   streepjes.forEach(function (s, i) { s.addEventListener('click', function () { toon(i); }); });
 
-  /* ---------- van tekening tot tuin: de stap in het midden bepaalt het beeld ---------- */
+  /* ---------- van tekening tot tuin: het beeld volgt de scroll traploos ----------
+     Tussen twee stappen schuift de volgende foto van onder over de vorige heen,
+     de tekst van de stap in het midden licht op en de voortgangsbalk loopt mee. */
+  var traject = document.querySelector('.traject');
   var stappen = [].slice.call(document.querySelectorAll('[data-stap]'));
   var figuren = [].slice.call(document.querySelectorAll('.tekentafel figure'));
   var balkjes = [].slice.call(document.querySelectorAll('.voortgang span'));
-  var actief = 0;
-  function zetStap(i) {
-    if (i === actief) return;
-    actief = i;
-    stappen.forEach(function (s, j) { s.classList.toggle('actief', j === i); });
-    figuren.forEach(function (f, j) { f.classList.toggle('aan', j === i); });
-    balkjes.forEach(function (b, j) { b.classList.toggle('aan', j <= i); });
-  }
-  function kiesStap() {
-    var midden = window.innerHeight * 0.5, beste = 0, afstand = Infinity;
+  function klem(x) { return x < 0 ? 0 : x > 1 ? 1 : x; }
+  function zacht(x) { x = klem(x); return x * x * (3 - 2 * x); }
+  var kader = document.querySelector('.traject-kader');
+  function vloei() {
+    if (!kader || kader.offsetParent === null) return; /* mobiel: elke stap heeft zijn eigen foto */
+    var midden = window.innerHeight * 0.55;
+    var c = stappen.map(function (s) { var r = s.getBoundingClientRect(); return r.top + r.height / 2; });
+    var p = 0;
+    if (midden >= c[c.length - 1]) p = c.length - 1;
+    else for (var i = 0; i < c.length - 1; i++) {
+      if (midden < c[i + 1]) { p = i + klem((midden - c[i]) / (c[i + 1] - c[i])); break; }
+    }
     stappen.forEach(function (s, j) {
-      var r = s.getBoundingClientRect();
-      var d = Math.abs(r.top + r.height / 2 - midden);
-      if (d < afstand) { afstand = d; beste = j; }
+      var nabij = 1 - klem(Math.abs(p - j));
+      s.style.setProperty('--nabij', nabij.toFixed(3));
+      s.classList.toggle('actief', Math.round(p) === j);
     });
-    zetStap(beste);
+    figuren.forEach(function (f, j) {
+      var r = j === 0 ? 1 : zacht((p - (j - 1)) * 1.15 - 0.075);
+      var weg = j < figuren.length - 1 ? zacht((p - j) * 1.15 - 0.075) : 0;
+      f.style.setProperty('--in', r.toFixed(4));
+      f.style.setProperty('--weg', weg.toFixed(4));
+    });
+    balkjes.forEach(function (b, j) { b.style.setProperty('--vul', klem(p - j + 1).toFixed(3)); });
   }
-  if (stappen.length) {
+  if (traject && stappen.length && figuren.length) {
+    traject.setAttribute('data-vloei', '');
     var wacht = false;
-    window.addEventListener('scroll', function () {
-      if (wacht) return; wacht = true;
-      requestAnimationFrame(function () { kiesStap(); wacht = false; });
-    }, { passive: true });
+    function plan() { if (wacht) return; wacht = true; requestAnimationFrame(function () { vloei(); wacht = false; }); }
+    window.addEventListener('scroll', plan, { passive: true });
+    window.addEventListener('resize', plan);
+    vloei();
   }
 
   /* ---------- voor en na ---------- */

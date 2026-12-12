@@ -455,3 +455,18 @@ footer .socials .icoon { width: 20px; height: 20px; }
 }
 .topbalk a, .topbalk .status, .topbalk .verberg-m { white-space: nowrap; }
 .topbalk .verberg-m { overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+
+/* ---------- van tekening tot tuin: traploos meescrollen (alleen met JS, anders de klassen hierboven) ---------- */
+.traject[data-vloei] .tekentafel figure { opacity: 1; scale: 1; transition: none; clip-path: inset(calc((1 - var(--in, 0)) * 100%) 0 0 0); will-change: clip-path; }
+.traject[data-vloei] .tekentafel figure img { scale: calc(1.12 - var(--in, 0) * .12 + var(--weg, 0) * .04); translate: 0 calc((1 - var(--in, 0)) * -4%); transform-origin: 50% 100%; will-change: scale, translate; }
+.traject[data-vloei] .tekentafel figure::after { content: ""; position: absolute; inset: 0; background: var(--inkt); opacity: calc(var(--weg, 0) * .45); pointer-events: none; z-index: 1; }
+.traject[data-vloei] .tekentafel figure:not(:first-child) { box-shadow: 0 -24px 40px -20px rgba(0, 0, 0, .45); }
+.traject[data-vloei] .tekentafel figcaption { opacity: calc(var(--in, 0) * 1.4 - .4); translate: 0 calc((1 - var(--in, 0)) * 12px); }
+.traject[data-vloei] .voortgang span::after { scale: var(--vul, 0) 1; transition: none; }
+@media (min-width: 861px) {
+  .traject[data-vloei] .stap > *:not(.stapnr) { opacity: calc(.38 + var(--nabij, 0) * .62); transition: opacity .15s linear; }
+  .traject[data-vloei] .stap .stapnr { color: rgba(224, 161, 115, calc(.45 + var(--nabij, 0) * .55)); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .traject[data-vloei] .tekentafel figure img { scale: 1; translate: none; }
+}
